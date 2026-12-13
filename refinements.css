@@ -45,6 +45,20 @@
   background: #eeece4;
 }
 
+.gate-card .gate-mark {
+  background: #c8f04a;
+  border-radius: 18px;
+  font-family: "DM Mono", monospace;
+  box-shadow: 10px 10px 0 var(--ink);
+  transform: rotate(-3deg);
+}
+
+.gate-card .gate-mark span {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
